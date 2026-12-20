@@ -116,7 +116,7 @@ def stats(data, w):
     window(0, 0, w, 172, 'GitHub Stats')
     rows = [('Public repos', 'repositories'), ('Stars earned', 'stars'),
             ('Commits', 'commits'), ('Pull requests', 'pull_requests'),
-            ('Issues opened', 'issues'), ('Code reviews', 'reviews')]
+            ('Issues opened', 'issues'), ('Active days', 'active_days')]
     for i, (name, key) in enumerate(rows):
         y = 31+i*20
         frame(14, y, 10, 10, colors[i], 1, 1)

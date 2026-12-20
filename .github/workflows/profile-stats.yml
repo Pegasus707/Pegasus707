@@ -6,10 +6,6 @@ on:
     - cron: '7,22,37,52 * * * *'
   push:
     branches: [main]
-    paths:
-      - .github/profile_stats.py
-      - .github/mac_panel.py
-      - .github/workflows/profile-stats.yml
 
 permissions:
   contents: write

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 122" width="480" height="366" role="img" shape-rendering="crispEdges">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 122" width="384" height="366" role="img" shape-rendering="crispEdges">
 <title>Fraud Detector</title>
 <desc>Open the Fraud Detector repository on GitHub.</desc>
 <defs>
@@ -11,7 +11,7 @@
 <pattern id="shell" patternUnits="userSpaceOnUse" width="2" height="2"><rect width="2" height="2" fill="#dfdacf"/><path fill="#aba599" d="M0 0h1v1H0zM1 1h1v1H1z"/></pattern>
 <pattern id="blue" patternUnits="userSpaceOnUse" width="2" height="2"><rect width="2" height="2" fill="#c7e5fc"/><path fill="#85b5e3" d="M0 0h1v1H0zM1 1h1v1H1z"/></pattern>
 </defs>
-<g transform="translate(-160 0) scale(1)">
+<g transform="translate(-128 0) scale(1)">
 <path fill="#121216" d="M0 0h640v122h-640z"/>
 <path fill="#fffffc" d="M1 1h638v120h-638z"/>
 <path fill="#121216" d="M4 5h632v1h-632z"/>
@@ -30,11 +30,6 @@
 <path fill="#121216" d="M617 9h6v1h-6z"/>
 <path fill="#121216" d="M622 6h1v4h-1z"/>
 <path fill="#fffffc" d="M271 2h98v16h-98z"/>
-<g transform="translate(287 5) scale(1.55 1.55)" shape-rendering="geometricPrecision">
-<g stroke="#121216" stroke-width="0.14" stroke-linejoin="miter" transform="translate(0.07 0)">
-<path fill="#121216" d="M0 0h4v1h-4zM19.6 0h1v1h-1zM0 1h1v1h-1zM4 1h1v1h-1zM0 2h1v1h-1zM4 2h1v1h-1zM6.2 2h1v1h-1zM8.2 2h2v1h-2zM12.4 2h3v1h-3zM19.6 2h1v1h-1zM0 3h4v1h-4zM6.2 3h2v1h-2zM11.4 3h1v1h-1zM15.4 3h1v1h-1zM19.6 3h1v1h-1zM0 4h1v1h-1zM6.2 4h1v1h-1zM11.4 4h1v1h-1zM15.4 4h1v1h-1zM19.6 4h1v1h-1zM0 5h1v1h-1zM6.2 5h1v1h-1zM11.4 5h1v1h-1zM15.4 5h1v1h-1zM19.6 5h1v1h-1zM0 6h1v1h-1zM6.2 6h1v1h-1zM12.4 6h3v1h-3zM19.6 6h1v1h-1zM19.6 7h1v1h-1zM17.6 8h2v1h-2z"/>
-</g>
-</g>
 <path fill="#121216" d="M0 107h640v1h-640z"/>
 <path fill="url(#paper)" d="M16 108h592v13h-592z"/>
 <path fill="#121216" d="M15 108h1v13h-1z"/>
@@ -72,8 +67,8 @@
 <path fill="#121216" d="M629 113h8v7h-8z"/>
 <path fill="#fffffc" d="M630 114h6v5h-6z"/>
 </g>
-<path fill="url(#mid)" d="M55 78h48v2h-48z"/>
-<g transform="translate(52 29) scale(1.24)">
+<path fill="url(#mid)" d="M37 78h48v2h-48z"/>
+<g transform="translate(34 29) scale(1.24)">
 <path fill="#121216" d="M2 6h31v1h1v1h1v20h-1v1h-1v1h-31v-1h-1v-1h-1v-20h1v-1h1v-1z"/>
 <path fill="#58ac78" d="M2 7h31v1h1v20h-1v1h-31v-1h-1v-20h1v-1z"/>
 <path fill="#c7ffbe" d="M2 7h31v1h-31z"/>
@@ -98,7 +93,7 @@
 <path fill="#bd1928" d="M24 15h2v7h-2z"/>
 <path fill="#bd1928" d="M24 23h2v2h-2z"/>
 </g>
-<g transform="translate(16.705 87) scale(1.55 1.55)" shape-rendering="geometricPrecision">
+<g transform="translate(4.151 87) scale(1.41 1.41)" shape-rendering="geometricPrecision">
 <g stroke="#121216" stroke-width="0.11" stroke-linejoin="miter" transform="translate(0.055 0)">
 <path fill="#121216" d="M0 0h5v1h-5zM27.52 0h1v1h-1zM33.78 0h4v1h-4zM47.04 0h1v1h-1zM63.43 0h1v1h-1zM0 1h1v1h-1zM27.52 1h1v1h-1zM33.78 1h1v1h-1zM37.78 1h1v1h-1zM47.04 1h1v1h-1zM63.43 1h1v1h-1zM0 2h1v1h-1zM6.13 2h1v1h-1zM8.13 2h2v1h-2zM12.26 2h3v1h-3zM17.39 2h1v1h-1zM21.39 2h1v1h-1zM24.52 2h4v1h-4zM33.78 2h1v1h-1zM37.78 2h1v1h-1zM40.91 2h3v1h-3zM46.04 2h3v1h-3zM52.17 2h3v1h-3zM58.3 2h3v1h-3zM62.43 2h3v1h-3zM68.56 2h3v1h-3zM73.69 2h1v1h-1zM75.69 2h2v1h-2zM0 3h4v1h-4zM6.13 3h2v1h-2zM15.26 3h1v1h-1zM17.39 3h1v1h-1zM21.39 3h1v1h-1zM23.52 3h1v1h-1zM27.52 3h1v1h-1zM33.78 3h1v1h-1zM37.78 3h1v1h-1zM39.91 3h1v1h-1zM43.91 3h1v1h-1zM47.04 3h1v1h-1zM51.17 3h1v1h-1zM55.17 3h1v1h-1zM57.3 3h1v1h-1zM63.43 3h1v1h-1zM67.56 3h1v1h-1zM71.56 3h1v1h-1zM73.69 3h2v1h-2zM0 4h1v1h-1zM6.13 4h1v1h-1zM12.26 4h4v1h-4zM17.39 4h1v1h-1zM21.39 4h1v1h-1zM23.52 4h1v1h-1zM27.52 4h1v1h-1zM33.78 4h1v1h-1zM37.78 4h1v1h-1zM39.91 4h5v1h-5zM47.04 4h1v1h-1zM51.17 4h5v1h-5zM57.3 4h1v1h-1zM63.43 4h1v1h-1zM67.56 4h1v1h-1zM71.56 4h1v1h-1zM73.69 4h1v1h-1zM0 5h1v1h-1zM6.13 5h1v1h-1zM11.26 5h1v1h-1zM15.26 5h1v1h-1zM17.39 5h1v1h-1zM21.39 5h1v1h-1zM23.52 5h1v1h-1zM27.52 5h1v1h-1zM33.78 5h1v1h-1zM37.78 5h1v1h-1zM39.91 5h1v1h-1zM47.04 5h1v1h-1zM51.17 5h1v1h-1zM57.3 5h1v1h-1zM63.43 5h1v1h-1zM67.56 5h1v1h-1zM71.56 5h1v1h-1zM73.69 5h1v1h-1zM0 6h1v1h-1zM6.13 6h1v1h-1zM12.26 6h4v1h-4zM18.39 6h4v1h-4zM24.52 6h4v1h-4zM33.78 6h4v1h-4zM40.91 6h4v1h-4zM48.04 6h2v1h-2zM52.17 6h4v1h-4zM58.3 6h3v1h-3zM64.43 6h2v1h-2zM68.56 6h3v1h-3zM73.69 6h1v1h-1z"/>
 </g>
