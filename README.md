@@ -2,7 +2,7 @@
 
 I’m Archit. I like tracing what happens after you click **Save**. I’m pursuing a master’s in computer science at **Ramnarain Ruia Autonomous College** and building websites through [Blank Space Studio](https://blankspacestudio.netlify.app/).
 
-<p><img src="./assets/views.svg" height="24" alt="Profile views"><img src="https://komarev.com/ghpvc/?username=Pegasus707&amp;label=&amp;style=flat-square&amp;color=49548d" height="24" alt="Current view count"></p>
+<p><img src="./assets/views.svg" height="20" alt="Profile views"><img src="https://komarev.com/ghpvc/?username=Pegasus707&amp;label=&amp;style=flat-square&amp;color=49548d" height="20" alt="Current view count"></p>
 
 <p align="center"><a href="https://github.com/Pegasus707/Career-Graph"><img src="./assets/career.svg" width="25%" alt="Open CareerGraph"></a><a href="https://github.com/Pegasus707/fintech-fraud-detector"><img src="./assets/fraud.svg" width="25%" alt="Open Fraud Detector"></a><a href="https://github.com/Pegasus707/Mumbai-metro-Aqualine"><img src="./assets/aqua.svg" width="25%" alt="Open Aqua Line"></a><a href="https://github.com/Pegasus707/Steganography-Based-Secure-File-Transfer-System"><img src="./assets/files.svg" width="25%" alt="Open Steganography"></a></p>
 
