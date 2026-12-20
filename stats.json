@@ -1,0 +1,28 @@
+{
+  "active_days": 32,
+  "as_of_utc": "2026-12-20",
+  "best_from": "2024-06-26",
+  "best_to": "2024-06-27",
+  "commits": 18,
+  "contributions": 130,
+  "current": 1,
+  "issues": 0,
+  "language_bytes": {
+    "CSS": 11488,
+    "Dockerfile": 317,
+    "HTML": 545,
+    "JavaScript": 163566,
+    "Jupyter Notebook": 278810,
+    "Python": 92028,
+    "TypeScript": 158495,
+    "Vue": 159626
+  },
+  "last_active": "2026-12-20",
+  "longest": 2,
+  "pull_requests": 0,
+  "repositories": 7,
+  "reviews": 0,
+  "since": "2024-01-25",
+  "stars": 0,
+  "updated_utc": "2026-12-20 09:47"
+}
